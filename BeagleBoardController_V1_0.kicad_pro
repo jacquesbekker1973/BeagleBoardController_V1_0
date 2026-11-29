@@ -665,7 +665,7 @@
         "uuid": "cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
       }
     ],
-    "used_designators": "#PWR1-12,C1-2,CON1-3,R1-2,U1-4",
+    "used_designators": "#PWR1-14,C1-2,CON1-4,R1-2,U1-5",
     "variants": []
   },
   "sheets": [
@@ -684,6 +684,10 @@
     [
       "7309a53c-ad29-4a7f-b96d-5201848ef759",
       "CAN"
+    ],
+    [
+      "d7c59975-28ea-4f44-8614-6a2731e47923",
+      "SerialBus"
     ]
   ],
   "text_variables": {},
