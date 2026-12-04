@@ -98,6 +98,52 @@
 		)
 	)
 	(sheet
+		(at 132.08 21.59)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "caaaf97f-fb78-4c4f-993d-8ffe1eef8694")
+		(property "Sheetname" "InputOutput"
+			(at 132.08 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "InputOutput.kicad_sch"
+			(at 132.08 39.9546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 16.51 20.32)
 		(size 15.24 17.78)
 		(exclude_from_sim no)
@@ -185,6 +231,52 @@
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 20.32)
+		(size 12.7 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c")
+		(property "Sheetname" "Opto"
+			(at 170.18 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Opto.kicad_sch"
+			(at 170.18 39.9546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
+					(page "7")
 				)
 			)
 		)

@@ -665,7 +665,7 @@
         "uuid": "cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
       }
     ],
-    "used_designators": "#PWR1-29,C1-8,CON1-5,D1,L1,R1-2,U1-8",
+    "used_designators": "#PWR1-45,C1-9,CON1-8,D1,L1,R1-10,U1-10",
     "variants": []
   },
   "sheets": [
@@ -688,6 +688,14 @@
     [
       "d7c59975-28ea-4f44-8614-6a2731e47923",
       "SerialBus"
+    ],
+    [
+      "caaaf97f-fb78-4c4f-993d-8ffe1eef8694",
+      "InputOutput"
+    ],
+    [
+      "ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c",
+      "Opto"
     ]
   ],
   "text_variables": {},
