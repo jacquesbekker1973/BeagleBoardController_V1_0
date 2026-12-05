@@ -4120,52 +4120,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80a")
+			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80b")
 		)
 		(pin "6"
-			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb57e")
+			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb57f")
 		)
 		(pin "3"
-			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b0")
+			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b1")
 		)
 		(pin "2"
-			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e0")
+			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e1")
 		)
 		(pin "7"
-			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b69")
+			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b6a")
 		)
 		(pin "1"
-			(uuid "14ebadf2-817d-4057-9f1c-7407eab12acb")
+			(uuid "14ebadf2-817d-4057-9f1c-7407eab12acc")
 		)
 		(pin "8"
-			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f7e")
+			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f7f")
 		)
 		(pin "3"
-			(uuid "2c6481af-8edb-4194-be79-d9ae3852639a")
+			(uuid "2c6481af-8edb-4194-be79-d9ae3852639b")
 		)
 		(pin "14"
-			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f0")
+			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f1")
 		)
 		(pin "2"
-			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd0")
+			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd1")
 		)
 		(pin "11"
-			(uuid "f3fad942-cca0-436a-8089-680d8170518b")
+			(uuid "f3fad942-cca0-436a-8089-680d8170518c")
 		)
 		(pin "12"
-			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce5")
+			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce6")
 		)
 		(pin "5"
-			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e2")
+			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e3")
 		)
 		(pin "13"
-			(uuid "248be9b1-87fa-449f-9f96-f70c3007066f")
+			(uuid "248be9b1-87fa-449f-9f96-f70c30070670")
 		)
 		(pin "9"
-			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa591f")
+			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa5920")
 		)
 		(pin "10"
-			(uuid "25efb952-57d3-4321-a762-1bd9ada6928e")
+			(uuid "25efb952-57d3-4321-a762-1bd9ada6928f")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
@@ -4244,52 +4244,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80a")
+			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80c")
 		)
 		(pin "6"
-			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb57e")
+			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb580")
 		)
 		(pin "3"
-			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b0")
+			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b2")
 		)
 		(pin "2"
-			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e0")
+			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e2")
 		)
 		(pin "7"
-			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b69")
+			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b6b")
 		)
 		(pin "1"
-			(uuid "14ebadf2-817d-4057-9f1c-7407eab12acb")
+			(uuid "14ebadf2-817d-4057-9f1c-7407eab12acd")
 		)
 		(pin "8"
-			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f7e")
+			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f80")
 		)
 		(pin "3"
-			(uuid "2c6481af-8edb-4194-be79-d9ae3852639a")
+			(uuid "2c6481af-8edb-4194-be79-d9ae3852639c")
 		)
 		(pin "14"
-			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f0")
+			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f2")
 		)
 		(pin "2"
-			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd0")
+			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd2")
 		)
 		(pin "11"
-			(uuid "f3fad942-cca0-436a-8089-680d8170518b")
+			(uuid "f3fad942-cca0-436a-8089-680d8170518d")
 		)
 		(pin "12"
-			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce5")
+			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce7")
 		)
 		(pin "5"
-			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e2")
+			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e4")
 		)
 		(pin "13"
-			(uuid "248be9b1-87fa-449f-9f96-f70c3007066f")
+			(uuid "248be9b1-87fa-449f-9f96-f70c30070671")
 		)
 		(pin "9"
-			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa591f")
+			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa5921")
 		)
 		(pin "10"
-			(uuid "25efb952-57d3-4321-a762-1bd9ada6928e")
+			(uuid "25efb952-57d3-4321-a762-1bd9ada69290")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
@@ -4444,52 +4444,52 @@
 			)
 		)
 		(pin "14"
-			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bed")
+			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bee")
 		)
 		(pin "2"
-			(uuid "73e032aa-1821-4272-960b-2aee3ca83f40")
+			(uuid "73e032aa-1821-4272-960b-2aee3ca83f41")
 		)
 		(pin "9"
-			(uuid "49de2db3-4587-4fed-8977-00e2d44a569e")
+			(uuid "49de2db3-4587-4fed-8977-00e2d44a569f")
 		)
 		(pin "1"
-			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954ee")
+			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954ef")
 		)
 		(pin "5"
-			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b3")
+			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b4")
 		)
 		(pin "12"
-			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e85")
+			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e86")
 		)
 		(pin "2"
-			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d86")
+			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d87")
 		)
 		(pin "10"
-			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1c")
+			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1d")
 		)
 		(pin "13"
-			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d6e")
+			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d6f")
 		)
 		(pin "6"
-			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fa")
+			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fb")
 		)
 		(pin "4"
-			(uuid "1577438a-5abe-4563-a23c-11334f78dd07")
+			(uuid "1577438a-5abe-4563-a23c-11334f78dd08")
 		)
 		(pin "11"
-			(uuid "80fed677-134a-4ee1-88d9-64770e21ea42")
+			(uuid "80fed677-134a-4ee1-88d9-64770e21ea43")
 		)
 		(pin "7"
-			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a7")
+			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a8")
 		)
 		(pin "3"
-			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc21")
+			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc22")
 		)
 		(pin "8"
-			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614b")
+			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614c")
 		)
 		(pin "3"
-			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81d")
+			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81e")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
@@ -4882,52 +4882,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80a")
+			(uuid "9f1c2e12-8202-478e-871f-d3aaad23a80d")
 		)
 		(pin "6"
-			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb57e")
+			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb581")
 		)
 		(pin "3"
-			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b0")
+			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b3")
 		)
 		(pin "2"
-			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e0")
+			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e3")
 		)
 		(pin "7"
-			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b69")
+			(uuid "add0f406-8d4d-4aaf-b9c8-62029ab78b6c")
 		)
 		(pin "1"
-			(uuid "14ebadf2-817d-4057-9f1c-7407eab12acb")
+			(uuid "14ebadf2-817d-4057-9f1c-7407eab12ace")
 		)
 		(pin "8"
-			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f7e")
+			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f81")
 		)
 		(pin "3"
-			(uuid "2c6481af-8edb-4194-be79-d9ae3852639a")
+			(uuid "2c6481af-8edb-4194-be79-d9ae3852639d")
 		)
 		(pin "14"
-			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f0")
+			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f3")
 		)
 		(pin "2"
-			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd0")
+			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd3")
 		)
 		(pin "11"
-			(uuid "f3fad942-cca0-436a-8089-680d8170518b")
+			(uuid "f3fad942-cca0-436a-8089-680d8170518e")
 		)
 		(pin "12"
-			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce5")
+			(uuid "cb026dc5-0b1f-4bb2-9057-823637206ce8")
 		)
 		(pin "5"
-			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e2")
+			(uuid "3cb9399b-5f20-46f3-a036-b6b41217b0e5")
 		)
 		(pin "13"
-			(uuid "248be9b1-87fa-449f-9f96-f70c3007066f")
+			(uuid "248be9b1-87fa-449f-9f96-f70c30070672")
 		)
 		(pin "9"
-			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa591f")
+			(uuid "ad6e3509-73f1-4a85-9f9d-aa7987fa5922")
 		)
 		(pin "10"
-			(uuid "25efb952-57d3-4321-a762-1bd9ada6928e")
+			(uuid "25efb952-57d3-4321-a762-1bd9ada69291")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
@@ -5004,52 +5004,52 @@
 			)
 		)
 		(pin "14"
-			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bed")
+			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bef")
 		)
 		(pin "2"
-			(uuid "73e032aa-1821-4272-960b-2aee3ca83f40")
+			(uuid "73e032aa-1821-4272-960b-2aee3ca83f42")
 		)
 		(pin "9"
-			(uuid "49de2db3-4587-4fed-8977-00e2d44a569e")
+			(uuid "49de2db3-4587-4fed-8977-00e2d44a56a0")
 		)
 		(pin "1"
-			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954ee")
+			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954f0")
 		)
 		(pin "5"
-			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b3")
+			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b5")
 		)
 		(pin "12"
-			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e85")
+			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e87")
 		)
 		(pin "2"
-			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d86")
+			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d88")
 		)
 		(pin "10"
-			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1c")
+			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1e")
 		)
 		(pin "13"
-			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d6e")
+			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d70")
 		)
 		(pin "6"
-			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fa")
+			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fc")
 		)
 		(pin "4"
-			(uuid "1577438a-5abe-4563-a23c-11334f78dd07")
+			(uuid "1577438a-5abe-4563-a23c-11334f78dd09")
 		)
 		(pin "11"
-			(uuid "80fed677-134a-4ee1-88d9-64770e21ea42")
+			(uuid "80fed677-134a-4ee1-88d9-64770e21ea44")
 		)
 		(pin "7"
-			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a7")
+			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a9")
 		)
 		(pin "3"
-			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc21")
+			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc23")
 		)
 		(pin "8"
-			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614b")
+			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614d")
 		)
 		(pin "3"
-			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81d")
+			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81f")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
@@ -5364,52 +5364,52 @@
 			)
 		)
 		(pin "14"
-			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bed")
+			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bf0")
 		)
 		(pin "2"
-			(uuid "73e032aa-1821-4272-960b-2aee3ca83f40")
+			(uuid "73e032aa-1821-4272-960b-2aee3ca83f43")
 		)
 		(pin "9"
-			(uuid "49de2db3-4587-4fed-8977-00e2d44a569e")
+			(uuid "49de2db3-4587-4fed-8977-00e2d44a56a1")
 		)
 		(pin "1"
-			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954ee")
+			(uuid "0973ba82-f7c4-4a36-b30e-e6b2181954f1")
 		)
 		(pin "5"
-			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b3")
+			(uuid "b6f077e4-ca1c-448c-823a-dc15f4caf9b6")
 		)
 		(pin "12"
-			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e85")
+			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e88")
 		)
 		(pin "2"
-			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d86")
+			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d89")
 		)
 		(pin "10"
-			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1c")
+			(uuid "7271a6b0-e817-40be-95b7-c334e8dd6e1f")
 		)
 		(pin "13"
-			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d6e")
+			(uuid "56c8177f-cf5e-4e6b-a205-8ddaabc03d71")
 		)
 		(pin "6"
-			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fa")
+			(uuid "8e8c0340-f9fb-499e-b077-c8a179f826fd")
 		)
 		(pin "4"
-			(uuid "1577438a-5abe-4563-a23c-11334f78dd07")
+			(uuid "1577438a-5abe-4563-a23c-11334f78dd0a")
 		)
 		(pin "11"
-			(uuid "80fed677-134a-4ee1-88d9-64770e21ea42")
+			(uuid "80fed677-134a-4ee1-88d9-64770e21ea45")
 		)
 		(pin "7"
-			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a7")
+			(uuid "bf5e5265-b51d-446c-8e97-73c4469153aa")
 		)
 		(pin "3"
-			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc21")
+			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc24")
 		)
 		(pin "8"
-			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614b")
+			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614e")
 		)
 		(pin "3"
-			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81d")
+			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d820")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"

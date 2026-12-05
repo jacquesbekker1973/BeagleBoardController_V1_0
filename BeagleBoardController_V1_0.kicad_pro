@@ -665,7 +665,7 @@
         "uuid": "cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
       }
     ],
-    "used_designators": "#PWR1-45,C1-9,CON1-8,D1,L1,R1-10,U1-10",
+    "used_designators": "#PWR1-56,C1-17,CON1-8,D1,L1,R1-11,U1-11,X1",
     "variants": []
   },
   "sheets": [
@@ -696,6 +696,10 @@
     [
       "ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c",
       "Opto"
+    ],
+    [
+      "2bfd20b6-ecae-4bea-afdf-2651779cb0e1",
+      "CANController"
     ]
   ],
   "text_variables": {},
