@@ -392,7 +392,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "KiCadConnectors:15EDGRC-3.81-2P"
+		(symbol "KiCadConnectors:15EDGRC-3.81-3P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -408,8 +408,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "15EDGRC-3.81-3P"
+				(at -1.27 12.954 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -418,7 +418,7 @@
 					)
 				)
 			)
-			(property "Footprint" "KiCadConnectors:15EDGRC-3.81-2P"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -429,7 +429,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "file://C:\\PROJECTS\\PcBoards\\DataSheets\\15EDGRC-3.81-XXP-1Y-00A&Z(H).pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -451,10 +451,20 @@
 					)
 				)
 			)
-			(symbol "15EDGRC-3.81-2P_1_1"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "15EDGRC-3.81-3P_1_1"
 				(rectangle
-					(start 0 8.89)
-					(end 2.54 3.81)
+					(start -1.27 10.16)
+					(end 1.27 2.54)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -464,8 +474,8 @@
 					)
 				)
 				(rectangle
-					(start 0 7.747)
-					(end 1.27 7.493)
+					(start -1.27 9.017)
+					(end 0 8.763)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -475,8 +485,19 @@
 					)
 				)
 				(rectangle
-					(start 0 5.207)
-					(end 1.27 4.953)
+					(start -1.27 6.477)
+					(end 0 6.223)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 3.937)
+					(end 0 3.683)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -486,7 +507,7 @@
 					)
 				)
 				(pin passive line
-					(at -3.81 7.62 0)
+					(at -5.08 8.89 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -504,7 +525,7 @@
 					)
 				)
 				(pin passive line
-					(at -3.81 5.08 0)
+					(at -5.08 6.35 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -514,6 +535,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 3.81 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -915,32 +954,28 @@
 		)
 	)
 	(junction
-		(at 152.4 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c72ab53-3bdd-4412-a0c2-290f7fa2e49c")
-	)
-	(junction
-		(at 153.67 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44d5155d-1e54-4fab-bcda-3eefaea021b2")
-	)
-	(junction
 		(at 152.4 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8f0e6c83-909f-4835-b859-200abb5f2692")
+		(uuid "06cfd7f0-ab50-4432-a868-a2834791c1e5")
 	)
 	(junction
 		(at 153.67 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fe1c5d0a-75d3-4654-b6ad-e634058276ee")
+		(uuid "4792794d-f5e8-4371-a96f-4342da99d8a7")
 	)
-	(no_connect
-		(at 152.4 83.82)
-		(uuid "319b93a7-e8e5-43ca-8c8d-e9610b978a8d")
+	(junction
+		(at 152.4 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86f39fca-8f1c-40b4-93ce-3ad1166dd2e1")
+	)
+	(junction
+		(at 153.67 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f274e74f-e13c-43f9-9603-5dbb6fb60732")
 	)
 	(no_connect
 		(at 107.95 123.19)
@@ -962,6 +997,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 125.73) (xy 165.1 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10b1b6eb-2486-4372-9ed4-2e95f5b3bd98")
+	)
+	(wire
+		(pts
 			(xy 142.24 120.65) (xy 142.24 118.11)
 		)
 		(stroke
@@ -972,13 +1017,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 118.11) (xy 166.37 120.65)
+			(xy 165.1 120.65) (xy 165.1 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1cf3a398-befd-48b2-af0b-5677e062d3ef")
+		(uuid "14392a37-607f-41ea-93d8-3d8d5307489d")
+	)
+	(wire
+		(pts
+			(xy 153.67 118.11) (xy 165.1 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17332748-0de5-45fd-9ad6-455125354120")
 	)
 	(wire
 		(pts
@@ -989,6 +1044,16 @@
 			(type default)
 		)
 		(uuid "1d206256-bc6b-4662-b12a-4be2902965c9")
+	)
+	(wire
+		(pts
+			(xy 168.91 63.5) (xy 165.1 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "230be81a-d90b-4beb-82a5-29877cfd4e09")
 	)
 	(wire
 		(pts
@@ -1029,6 +1094,26 @@
 			(type default)
 		)
 		(uuid "57f2b1bd-ff47-4e75-89fa-f5077bc81406")
+	)
+	(wire
+		(pts
+			(xy 168.91 120.65) (xy 165.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a8a4898-f010-4ac1-a0e0-78dae64fe90e")
+	)
+	(wire
+		(pts
+			(xy 165.1 68.58) (xy 165.1 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbfbb24-4c70-4620-922f-48d33dfcaa88")
 	)
 	(wire
 		(pts
@@ -1102,13 +1187,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 60.96) (xy 165.1 60.96)
+			(xy 168.91 68.58) (xy 168.91 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d258a87-8dec-4c0e-9cde-1a3f0c41d0e1")
+		(uuid "8bb285af-3411-4296-a722-e1a56ca87942")
 	)
 	(wire
 		(pts
@@ -1152,6 +1237,26 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 123.19) (xy 168.91 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a098ddaf-4bf1-42f0-bdf9-5b3a10abd004")
+	)
+	(wire
+		(pts
+			(xy 165.1 125.73) (xy 165.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a34c923b-4659-4353-b60e-923e79ac595e")
+	)
+	(wire
+		(pts
 			(xy 116.84 48.26) (xy 116.84 55.88)
 		)
 		(stroke
@@ -1162,13 +1267,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 123.19) (xy 166.37 125.73)
+			(xy 165.1 66.04) (xy 168.91 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9f533b0-5032-4e0e-9916-ef85ca1ea112")
+		(uuid "ae72269c-c135-4522-bd84-33747affb2af")
+	)
+	(wire
+		(pts
+			(xy 168.91 125.73) (xy 168.91 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f5f060-05f3-456b-8500-aa578712f89e")
 	)
 	(wire
 		(pts
@@ -1198,27 +1313,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d1a61797-895f-40e6-933f-d9a40ea24dfc")
+		(uuid "e69d21e0-9da0-40bb-806a-36f83bfdc3ab")
 	)
 	(wire
 		(pts
-			(xy 153.67 118.11) (xy 166.37 118.11)
+			(xy 152.4 60.96) (xy 165.1 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8cd43b9-9f69-41fb-ace1-236df716386e")
-	)
-	(wire
-		(pts
-			(xy 165.1 60.96) (xy 165.1 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0b07a35-edc2-43e4-a134-47e708991776")
+		(uuid "e6facb5b-5cc1-44ab-995b-6408a829545e")
 	)
 	(wire
 		(pts
@@ -1232,6 +1337,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 63.5) (xy 165.1 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb25b046-15cf-474b-969a-58af0bb9fad4")
+	)
+	(wire
+		(pts
 			(xy 96.52 60.96) (xy 106.68 60.96)
 		)
 		(stroke
@@ -1239,16 +1354,6 @@
 			(type default)
 		)
 		(uuid "ed3a298d-dc31-45c1-9ef6-f835d608a1bd")
-	)
-	(wire
-		(pts
-			(xy 165.1 66.04) (xy 165.1 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ede6a091-e0a8-4945-8783-83d53ac38604")
 	)
 	(wire
 		(pts
@@ -1279,16 +1384,6 @@
 			(type default)
 		)
 		(uuid "f975c930-aa6a-48ec-a1a1-5e1cca466897")
-	)
-	(wire
-		(pts
-			(xy 153.67 125.73) (xy 166.37 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc44ff8c-c5f9-4b15-b058-81700a33107c")
 	)
 	(global_label "CAN1_TX"
 		(shape input)
@@ -1487,7 +1582,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R120"
+		(property "Value" "120R"
 			(at 156.21 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1625,87 +1720,6 @@
 		)
 	)
 	(symbol
-		(lib_id "KiCadConnectors:15EDGRC-3.81-2P")
-		(at 170.18 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0da729fb-79d8-4ee1-a1b9-5ee0cb9af1bf")
-		(property "Reference" "CON3"
-			(at 173.99 121.9199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 170.18 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-2P"
-			(at 170.18 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "file://C:\\PROJECTS\\PcBoards\\DataSheets\\15EDGRC-3.81-XXP-1Y-00A&Z(H).pdf"
-			(at 170.18 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "003998b6-10fe-4bb1-ab5b-188e9940d90e")
-		)
-		(pin "1"
-			(uuid "55b69a93-12d2-4083-8a04-ffe5700751fc")
-		)
-		(instances
-			(project "BeagleBoardController_V1_0"
-				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
-					(reference "CON3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 152.4 64.77 0)
 		(unit 1)
@@ -1728,7 +1742,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R120"
+		(property "Value" "120R"
 			(at 154.94 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1782,6 +1796,162 @@
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2526493f-8a83-4f38-abae-ce30a68d5ddb")
+		(property "Reference" "#PWR011"
+			(at 168.91 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5639aa9-3f1e-4817-b62f-196aa74ced22")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47e48baa-ed18-4343-86a4-849a1739ac7e")
+		(property "Reference" "#PWR010"
+			(at 168.91 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d03b9ef-965f-4667-bf40-a67378efbdbf")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -2520,8 +2690,8 @@
 		)
 	)
 	(symbol
-		(lib_id "KiCadConnectors:15EDGRC-3.81-2P")
-		(at 168.91 71.12 0)
+		(lib_id "KiCadConnectors:15EDGRC-3.81-3P")
+		(at 173.99 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2529,10 +2699,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc8f2daf-52dc-481a-86f8-2b096d2b3122")
-		(property "Reference" "CON2"
-			(at 172.72 64.7699 0)
+		(uuid "bab50492-2e56-45c9-8acc-0f3b9e873cde")
+		(property "Reference" "CON10"
+			(at 172.72 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2542,18 +2711,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 168.91 71.12 0)
+		(property "Value" "15EDGRC-3.81-3P"
+			(at 173.228 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-2P"
-			(at 168.91 71.12 0)
+		(property "Footprint" ""
+			(at 173.99 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,8 +2733,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "file://C:\\PROJECTS\\PcBoards\\DataSheets\\15EDGRC-3.81-XXP-1Y-00A&Z(H).pdf"
-			(at 168.91 71.12 0)
+		(property "Datasheet" ""
+			(at 173.99 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,7 +2745,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 71.12 0)
+			(at 173.99 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2585,16 +2755,19 @@
 				)
 			)
 		)
+		(pin "3"
+			(uuid "e114f84b-e699-4998-92ce-2ad368603df4")
+		)
 		(pin "2"
-			(uuid "ace306fb-4f13-44c1-bc91-221702ff8432")
+			(uuid "ae1f7c77-a8b8-4668-bef5-79b85d5a3c6e")
 		)
 		(pin "1"
-			(uuid "72db36b0-5f84-4d69-8277-09e8a8a4dd2b")
+			(uuid "6f8254fc-a277-417a-b5f5-c9764e199efa")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
-					(reference "CON2")
+					(reference "CON10")
 					(unit 1)
 				)
 			)
@@ -2773,6 +2946,90 @@
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "KiCadConnectors:15EDGRC-3.81-3P")
+		(at 173.99 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dff44caa-b2e9-4561-b53f-804545459c52")
+		(property "Reference" "CON9"
+			(at 172.72 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15EDGRC-3.81-3P"
+			(at 173.228 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "6d30d36c-c99b-41f3-acd6-d014faa1d9bc")
+		)
+		(pin "2"
+			(uuid "fe965d7b-4952-42b6-bf6d-50da0e9aa3c9")
+		)
+		(pin "1"
+			(uuid "f8ac8382-74f5-4a60-9d63-162473d49d7e")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/7309a53c-ad29-4a7f-b96d-5201848ef759"
+					(reference "CON9")
 					(unit 1)
 				)
 			)

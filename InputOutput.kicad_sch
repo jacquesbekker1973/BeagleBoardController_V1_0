@@ -5,169 +5,14 @@
 	(uuid "0bc13cf5-8287-481e-96b2-c720c32ac462")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "KiCadConnectors:15EDGRC-3.81-4P"
+		(symbol "KiCadConnectors:15EDGRC-3.81-5P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "CON"
-				(at -0.254 -9.906 0)
+				(at 1.016 -9.398 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -176,8 +21,8 @@
 					)
 				)
 			)
-			(property "Value" "15EDGRC-3.81-4P"
-				(at 0 0 0)
+			(property "Value" "15EDGRC-3.81-5P"
+				(at 0.508 8.382 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -219,10 +64,20 @@
 					)
 				)
 			)
-			(symbol "15EDGRC-3.81-4P_1_1"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "15EDGRC-3.81-5P_1_1"
 				(rectangle
-					(start -1.27 5.08)
-					(end 1.27 -5.08)
+					(start 0 6.35)
+					(end 2.54 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -232,8 +87,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 3.937)
-					(end 0 3.683)
+					(start 0 5.207)
+					(end 1.27 4.953)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -243,8 +98,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 1.397)
-					(end 0 1.143)
+					(start 0 2.667)
+					(end 1.27 2.413)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -254,8 +109,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -1.143)
-					(end 0 -1.397)
+					(start 0 0.127)
+					(end 1.27 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -265,8 +120,19 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -3.683)
-					(end 0 -3.937)
+					(start 0 -2.413)
+					(end 1.27 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0 -4.953)
+					(end 1.27 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -276,7 +142,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 3.81 0)
+					(at -3.81 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -294,7 +160,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 1.27 0)
+					(at -3.81 2.54 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -312,7 +178,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -1.27 0)
+					(at -3.81 0 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -330,7 +196,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -3.81 0)
+					(at -3.81 -2.54 0)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -340,6 +206,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -897,6 +781,141 @@
 						)
 					)
 					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "KiCadPassives:C_0805"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CVal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0805_0_1"
+				(polyline
+					(pts
+						(xy -2.032 13.462) (xy 2.032 13.462)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 11.938) (xy 2.032 11.938)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0805_1_1"
+				(pin passive line
+					(at 0 16.51 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 8.89 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4572,16 +4591,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 41.91) (xy 48.26 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c1330ca-c9fc-4ac3-8c4e-8f6bed9ca14a")
-	)
-	(wire
-		(pts
 			(xy 113.03 80.01) (xy 118.11 80.01)
 		)
 		(stroke
@@ -4612,6 +4621,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 38.1) (xy 48.26 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5127ecc-5461-433e-b3d2-01dcf812712f")
+	)
+	(wire
+		(pts
 			(xy 35.56 33.02) (xy 35.56 38.1)
 		)
 		(stroke
@@ -4619,6 +4638,16 @@
 			(type default)
 		)
 		(uuid "b4c3f6c4-84ac-44e5-9047-462db15066af")
+	)
+	(wire
+		(pts
+			(xy 127 44.45) (xy 127 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8c6d1bc-7772-4574-adb7-81c5efdeebcc")
 	)
 	(wire
 		(pts
@@ -4642,13 +4671,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 50.8) (xy 48.26 52.07)
+			(xy 48.26 50.8) (xy 48.26 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c82d482c-48fe-47a3-a2b9-5880ee96d320")
+		(uuid "ced13ad7-9e76-4714-9dfd-4052c82bd00f")
 	)
 	(wire
 		(pts
@@ -4783,88 +4812,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 48.26 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02d260c2-41d7-4b6d-b5dd-ef38f79ae369")
-		(property "Reference" "C9"
-			(at 52.07 45.7199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 52.07 48.2599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.2252 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 48.26 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "132a92c4-b6f8-462d-94da-a1e3c84cd84f")
-		)
-		(pin "2"
-			(uuid "709e6c3e-40f3-4d60-aa98-3770081e9727")
-		)
-		(instances
-			(project "BeagleBoardController_V1_0"
-				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
-					(reference "C9")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -5105,6 +5052,88 @@
 		)
 	)
 	(symbol
+		(lib_id "KiCadPassives:C_0805")
+		(at 48.26 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a3673ce-292c-4908-a3d6-fcb7518dfe83")
+		(property "Reference" "C21"
+			(at 52.07 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 52.07 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51cc8839-5c5a-41d7-8958-0d4f737f70d9")
+		)
+		(pin "2"
+			(uuid "7b9da49b-d8ab-4aab-a9df-22e32b5bb22d")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 35.56 64.77 0)
 		(unit 1)
@@ -5300,6 +5329,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 48.26 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a911aa6-5307-4cee-91f4-9830c2a403e8")
+		(property "Reference" "#PWR068"
+			(at 48.26 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 48.26 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 48.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10f97a71-f744-45f5-9e40-a72445662fa0")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "SN74ACT17PWR_2")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 64.77 0)
@@ -5419,7 +5526,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 52.07 0)
+		(at 127 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5428,9 +5535,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "73c58a7b-4672-4d8f-a8a7-8a2c44da4420")
-		(property "Reference" "#PWR033"
-			(at 48.26 58.42 0)
+		(uuid "5d0e6923-2891-4583-9b65-c9f36b89d498")
+		(property "Reference" "#PWR032"
+			(at 127 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5441,7 +5548,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 57.15 0)
+			(at 127 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5451,7 +5558,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 52.07 0)
+			(at 127 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5462,7 +5569,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 52.07 0)
+			(at 127 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5473,7 +5580,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 52.07 0)
+			(at 127 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,20 +5591,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "e772acdc-bab6-4c1a-9be1-25868e0542f5")
+			(uuid "d2666394-7d69-4186-b041-4b401803689c")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 48.26 41.91 0)
+		(lib_id "power:GND")
+		(at 48.26 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5506,9 +5613,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "782be17d-d7f6-4bc3-8636-ad1a1fa71b21")
-		(property "Reference" "#PWR032"
-			(at 48.26 45.72 0)
+		(uuid "6b3a62ef-e36c-4c36-8bad-465f64b278c8")
+		(property "Reference" "#PWR069"
+			(at 48.26 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5518,8 +5625,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 48.26 36.83 0)
+		(property "Value" "GND"
+			(at 48.26 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5529,7 +5636,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 41.91 0)
+			(at 48.26 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,7 +5647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 41.91 0)
+			(at 48.26 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5550,8 +5657,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 48.26 41.91 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,12 +5669,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "171cbd03-5572-4414-a94e-8963a0ee95b0")
+			(uuid "9cde1b05-c6c1-4fe1-9658-412d09af84ef")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
-					(reference "#PWR032")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -5888,6 +5995,97 @@
 		)
 	)
 	(symbol
+		(lib_id "KiCadConnectors:15EDGRC-3.81-5P")
+		(at 130.81 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c77cd7b5-539c-416c-b752-ee532e5e4dfd")
+		(property "Reference" "CON2"
+			(at 134.62 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15EDGRC-3.81-5P"
+			(at 134.62 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a52c9475-0e4b-430f-b46a-308932042e74")
+		)
+		(pin "4"
+			(uuid "23519142-c058-490a-8474-74117949cc29")
+		)
+		(pin "1"
+			(uuid "29fc1c0d-48c6-45f1-b0a1-68671b0e3f61")
+		)
+		(pin "2"
+			(uuid "e2e33efa-c5ce-412a-a0e1-d01c528fb27a")
+		)
+		(pin "5"
+			(uuid "49a82293-f074-40bd-b901-590365ceff8d")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
+					(reference "CON2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "SN74ACT17PWR_4")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 95.25 0)
@@ -6001,93 +6199,6 @@
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
 					(reference "U8")
 					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "KiCadConnectors:15EDGRC-3.81-4P")
-		(at 132.08 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dbd4fa2c-99af-47d5-8868-ac2d3eb368f5")
-		(property "Reference" "CON6"
-			(at 130.302 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15EDGRC-3.81-4P"
-			(at 130.81 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "b47d1517-13cf-49c4-b57a-8153c8816f08")
-		)
-		(pin "1"
-			(uuid "05f19137-7afd-4dfa-8eab-51f41bc85c63")
-		)
-		(pin "2"
-			(uuid "1b68296f-ae3a-4b61-ab53-5934ffcad0ee")
-		)
-		(pin "3"
-			(uuid "04c1a277-c1ec-4547-81a2-890f76f71014")
-		)
-		(instances
-			(project "BeagleBoardController_V1_0"
-				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/caaaf97f-fb78-4c4f-993d-8ffe1eef8694"
-					(reference "CON6")
-					(unit 1)
 				)
 			)
 		)
