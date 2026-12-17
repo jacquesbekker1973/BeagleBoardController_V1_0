@@ -665,7 +665,7 @@
         "uuid": "cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
       }
     ],
-    "used_designators": "#PWR1-70,C1-21,CON1-11,D1-2,F1,L1,R1-12,U1-13,X1-2",
+    "used_designators": "#PWR1-90,C1-24,CON1-13,D1-2,F1,L1,R1-22,U1-17,X1-2",
     "variants": []
   },
   "sheets": [
@@ -700,6 +700,10 @@
     [
       "2bfd20b6-ecae-4bea-afdf-2651779cb0e1",
       "CANController"
+    ],
+    [
+      "9341959c-5d7a-423b-8679-dac9f141e503",
+      "RS485_RS422"
     ]
   ],
   "text_variables": {},

@@ -31,7 +31,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "KiCadConnectors:15EDGRC-3.81-5P"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -251,17 +251,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -943,17 +944,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1500,17 +1502,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2057,17 +2060,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2614,17 +2618,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3171,17 +3176,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3728,17 +3734,18 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "SN74ACT17PWR"
+				(at 2.032 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4816,7 +4823,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_1")
+		(lib_name "SN74ACT17PWR_3")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 49.53 0)
 		(unit 2)
@@ -4849,7 +4856,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4934,7 +4941,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_3")
+		(lib_name "SN74ACT17PWR_4")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 81.28 0)
 		(unit 4)
@@ -4967,7 +4974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5212,6 +5219,7 @@
 		)
 	)
 	(symbol
+		(lib_name "SN74ACT17PWR_5")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 34.29 0)
 		(unit 1)
@@ -5244,7 +5252,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5407,7 +5415,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_2")
+		(lib_name "SN74ACT17PWR_6")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 64.77 0)
 		(unit 3)
@@ -5440,7 +5448,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -5681,7 +5689,6 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_5")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 110.49 0)
 		(unit 6)
@@ -5714,7 +5721,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5799,7 +5806,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_6")
+		(lib_name "SN74ACT17PWR_1")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 35.56 48.26 0)
 		(unit 7)
@@ -5832,7 +5839,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 35.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6028,7 +6035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-5P"
 			(at 130.81 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6086,7 +6093,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SN74ACT17PWR_4")
+		(lib_name "SN74ACT17PWR_2")
 		(lib_id "KiCadDrivers:SN74ACT17PWR")
 		(at 95.25 95.25 0)
 		(unit 5)
@@ -6119,7 +6126,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 95.25 95.25 0)
 			(hide yes)
 			(show_name no)

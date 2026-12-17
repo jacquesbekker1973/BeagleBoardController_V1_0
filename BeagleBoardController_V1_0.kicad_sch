@@ -6,7 +6,7 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 199.39 20.32)
+		(at 177.8 19.05)
 		(size 12.7 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "2bfd20b6-ecae-4bea-afdf-2651779cb0e1")
 		(property "Sheetname" "CANController"
-			(at 199.39 19.6084 0)
+			(at 177.8 18.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "CANController.kicad_sch"
-			(at 199.39 39.9546 0)
+			(at 177.8 38.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,6 +98,52 @@
 		)
 	)
 	(sheet
+		(at 213.36 17.78)
+		(size 15.24 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9341959c-5d7a-423b-8679-dac9f141e503")
+		(property "Sheetname" "RS485_RS422"
+			(at 213.36 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RS485_RS422.kicad_sch"
+			(at 213.36 38.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 43.18 20.32)
 		(size 15.24 17.78)
 		(exclude_from_sim no)
@@ -144,7 +190,7 @@
 		)
 	)
 	(sheet
-		(at 132.08 21.59)
+		(at 124.46 20.32)
 		(size 12.7 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -160,7 +206,7 @@
 		)
 		(uuid "caaaf97f-fb78-4c4f-993d-8ffe1eef8694")
 		(property "Sheetname" "InputOutput"
-			(at 132.08 20.8784 0)
+			(at 124.46 19.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -171,7 +217,7 @@
 			)
 		)
 		(property "Sheetfile" "InputOutput.kicad_sch"
-			(at 132.08 39.9546 0)
+			(at 124.46 38.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -236,7 +282,7 @@
 		)
 	)
 	(sheet
-		(at 99.06 21.59)
+		(at 96.52 21.59)
 		(size 12.7 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -252,7 +298,7 @@
 		)
 		(uuid "d7c59975-28ea-4f44-8614-6a2731e47923")
 		(property "Sheetname" "SerialBus"
-			(at 99.06 20.8784 0)
+			(at 96.52 20.8784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -263,7 +309,7 @@
 			)
 		)
 		(property "Sheetfile" "SerialBus.kicad_sch"
-			(at 99.06 38.6846 0)
+			(at 96.52 38.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -282,7 +328,7 @@
 		)
 	)
 	(sheet
-		(at 170.18 20.32)
+		(at 153.67 19.05)
 		(size 12.7 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -298,7 +344,7 @@
 		)
 		(uuid "ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c")
 		(property "Sheetname" "Opto"
-			(at 170.18 19.6084 0)
+			(at 153.67 18.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -309,7 +355,7 @@
 			)
 		)
 		(property "Sheetfile" "Opto.kicad_sch"
-			(at 170.18 39.9546 0)
+			(at 153.67 38.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

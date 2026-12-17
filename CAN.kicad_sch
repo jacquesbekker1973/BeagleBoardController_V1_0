@@ -418,7 +418,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "KiCadConnectors:15EDGRC-3.81-3P"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2722,7 +2722,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-3P"
 			(at 173.99 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2984,7 +2984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-3P"
 			(at 173.99 72.39 0)
 			(hide yes)
 			(show_name no)
