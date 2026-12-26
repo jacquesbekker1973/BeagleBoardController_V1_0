@@ -469,8 +469,8 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_to_pin": "error",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
@@ -665,7 +665,7 @@
         "uuid": "cbb76f9e-dc6c-49f0-9812-d3343ae9458d"
       }
     ],
-    "used_designators": "#PWR1-90,C1-24,CON1-13,D1-2,F1,L1,R1-22,U1-17,X1-2",
+    "used_designators": "#PWR1-121,C1-28,CON1-15,D1-8,F1,FD1-3,L1,MH1-4,R1-31,SL1-2,TP1-5,U1-22,X1-2",
     "variants": []
   },
   "sheets": [
@@ -703,7 +703,7 @@
     ],
     [
       "9341959c-5d7a-423b-8679-dac9f141e503",
-      "RS485_RS422"
+      "RS485_RS422_ASYNC (page 9)"
     ]
   ],
   "text_variables": {},

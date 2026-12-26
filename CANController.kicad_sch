@@ -5,146 +5,6 @@
 	(uuid "3baa8102-932a-4e93-b19c-2f540bdf4d23")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_CAN_LIN:SN65HVD230"
 			(pin_names
 				(offset 1.016)
@@ -1182,6 +1042,128 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "KiCadPassives:R_0805"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Rval"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0805_0_1"
+				(rectangle
+					(start 2.54 2.794)
+					(end -2.54 4.826)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0805_1_1"
+				(pin passive line
+					(at -3.81 3.81 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 3.81 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -1444,16 +1426,16 @@
 		(uuid "1d305dd9-5b1f-4401-84f5-e021ce85ea58")
 	)
 	(junction
-		(at 185.42 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35d776f7-5459-4cd2-a6d7-bc2e6ba6a2f6")
-	)
-	(junction
 		(at 53.34 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3aec4a84-521c-4243-b8b0-60f84d116c4e")
+	)
+	(junction
+		(at 185.42 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a7182b5-0cf3-451a-ab3a-729a58918522")
 	)
 	(junction
 		(at 63.5 64.77)
@@ -1462,10 +1444,10 @@
 		(uuid "66b25ea5-6704-4f8c-a602-4b65e57f45ce")
 	)
 	(junction
-		(at 185.42 45.72)
+		(at 185.42 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6d0b16c3-7da1-41a4-aa46-742481a59e08")
+		(uuid "68641200-f555-43ad-aed1-b0067ed751a3")
 	)
 	(junction
 		(at 53.34 138.43)
@@ -1474,16 +1456,16 @@
 		(uuid "bd4b266c-585e-4e2e-bc44-c123559cf7f4")
 	)
 	(junction
-		(at 185.42 127)
+		(at 184.15 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d3877657-1ade-4c49-82c8-8624e55ac8b3")
+		(uuid "be4c1df8-2bf3-404a-9da5-ab10ec55c12f")
 	)
 	(junction
-		(at 185.42 119.38)
+		(at 184.15 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f1813aaf-0ed5-4ebb-91a1-90b88411e98c")
+		(uuid "efe5317d-b34a-43fb-98d7-9cf3f2ad0cae")
 	)
 	(no_connect
 		(at 102.87 50.8)
@@ -1519,13 +1501,23 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 45.72) (xy 185.42 45.72)
+			(xy 173.99 45.72) (xy 194.31 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "01f6dbb0-a9f8-4edc-ab4b-ec0e151948d1")
+	)
+	(wire
+		(pts
+			(xy 185.42 127) (xy 194.31 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073339d3-db83-413d-937b-169983b00628")
 	)
 	(wire
 		(pts
@@ -1616,16 +1608,6 @@
 			(type default)
 		)
 		(uuid "23ac4901-94fb-4b51-8c86-1815ec298c46")
-	)
-	(wire
-		(pts
-			(xy 185.42 119.38) (xy 194.31 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23ffd7f2-078c-4d00-9ea3-9593c4a6df74")
 	)
 	(wire
 		(pts
@@ -1909,13 +1891,13 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 53.34) (xy 185.42 53.34)
+			(xy 185.42 119.38) (xy 194.31 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b900479-c864-49c9-9e0a-362b3708d30d")
+		(uuid "6e0ee5af-f45d-486d-844c-49b5f96d3e4f")
 	)
 	(wire
 		(pts
@@ -2079,16 +2061,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 127) (xy 194.31 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa360a4c-a603-4f30-9c8e-49a956d3ea9c")
-	)
-	(wire
-		(pts
 			(xy 53.34 138.43) (xy 55.88 138.43)
 		)
 		(stroke
@@ -2199,7 +2171,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 53.34) (xy 194.31 53.34)
+			(xy 173.99 53.34) (xy 194.31 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2236,16 +2208,6 @@
 			(type default)
 		)
 		(uuid "e6510d8b-c5d6-42e1-b229-5b2ff837772d")
-	)
-	(wire
-		(pts
-			(xy 185.42 45.72) (xy 194.31 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7b99f77-28ea-4ecb-8f06-38959ae117d9")
 	)
 	(wire
 		(pts
@@ -2485,7 +2447,7 @@
 			)
 		)
 	)
-	(global_label "NOT_CAN0_CS"
+	(global_label "NOT_CAN1_CS"
 		(shape input)
 		(at 57.15 124.46 180)
 		(fields_autoplaced yes)
@@ -2569,7 +2531,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0136f3b4-9109-4750-85d2-e8fb6a9d06d6")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR092"
 			(at 162.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -2629,7 +2591,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR067")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -2725,7 +2687,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "052bdec9-067e-45ea-95fc-c6861cc6503c")
-		(property "Reference" "CON5"
+		(property "Reference" "CON11"
 			(at 201.93 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2792,7 +2754,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "CON5")
+					(reference "CON11")
 					(unit 1)
 				)
 			)
@@ -2810,7 +2772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08b95a40-13bd-4ab2-a24c-785a1bd8307e")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR086"
 			(at 149.86 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +2832,89 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR023")
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "KiCadPassives:R_0805")
+		(at 187.96 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f81da19-eed8-4af8-8dbd-9dde2c10f83c")
+		(property "Reference" "R28"
+			(at 186.69 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120R"
+			(at 186.69 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 187.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "04ebfc04-d386-45aa-86c6-522b39e13015")
+		)
+		(pin "1"
+			(uuid "7b80920e-f864-4ea8-9899-06fbaabf79cc")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -2887,7 +2931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1463d330-9775-4023-9f6c-7d7777faf443")
-		(property "Reference" "C18"
+		(property "Reference" "C16"
 			(at 45.974 148.336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2951,7 +2995,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C18")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -2969,7 +3013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c7756f6-8dd6-4025-a7ac-8a30ce6381cc")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR071"
 			(at 53.34 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3029,7 +3073,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR016")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -3047,7 +3091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fd8e83b-623d-49af-8903-23cbd7ff5f31")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR072"
 			(at 53.34 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -3107,7 +3151,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR057")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -3125,7 +3169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2276b6b1-f2d9-4954-b6f0-a722dc71fa42")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR075"
 			(at 87.63 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3185,7 +3229,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR020")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -3203,7 +3247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23c9a895-a0d2-474c-89f6-fe19ae89578f")
-		(property "Reference" "C11"
+		(property "Reference" "C19"
 			(at 113.03 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3267,88 +3311,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 185.42 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2bbc5f21-8be4-4f02-bf8e-c6f9938e9c64")
-		(property "Reference" "R11"
-			(at 179.07 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120R"
-			(at 179.07 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 183.642 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 185.42 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "adda135f-2fe5-4414-9e54-9ed381ed60a1")
-		)
-		(pin "2"
-			(uuid "7bbc181f-cb04-4dc5-b914-311cf3a2cfde")
-		)
-		(instances
-			(project "BeagleBoardController_V1_0"
-				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "R11")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -3366,7 +3329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "301bb9a4-cfba-400f-a23a-22219835d67d")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR082"
 			(at 109.22 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -3426,7 +3389,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR062")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -3444,7 +3407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f2d6958-684b-4b1c-813b-0c58c16d806f")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR078"
 			(at 87.63 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -3504,7 +3467,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR060")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -3522,7 +3485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3fb949aa-9761-4ed1-a684-9742572238bd")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR088"
 			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3582,7 +3545,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR065")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -3600,7 +3563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "407998fc-4731-4d21-b312-c8a709e1bcce")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR080"
 			(at 109.22 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3660,7 +3623,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR046")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -3678,7 +3641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c4fcc7a-9cf1-445b-b1d2-5c31147825b1")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR094"
 			(at 198.12 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -3738,7 +3701,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR012")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -3756,7 +3719,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "515d9333-130c-4514-aea1-c58ca9918df2")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR074"
 			(at 63.5 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -3816,7 +3779,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR058")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -3834,7 +3797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5722e33d-e521-457b-91ec-d09662a8378f")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR087"
 			(at 149.86 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3894,7 +3857,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR064")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -3911,7 +3874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5832af64-a0bd-4d2e-8ebb-9db8eef1971c")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR089"
 			(at 162.56 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3971,7 +3934,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR048")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -3989,7 +3952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6802a2d2-d4e3-4f76-a1c3-8aed83383be1")
-		(property "Reference" "C15"
+		(property "Reference" "C21"
 			(at 166.37 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,7 +4016,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C15")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -4071,7 +4034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6826e5f2-8ce5-4036-949b-486084b78e2c")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR084"
 			(at 138.43 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4131,7 +4094,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR063")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -4149,7 +4112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cafa47f-083a-481e-b71c-65f8284856a3")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR083"
 			(at 138.43 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4209,7 +4172,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR025")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -4227,7 +4190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "739929e9-d5ae-4e82-bc6c-1f0c369433e1")
-		(property "Reference" "C4"
+		(property "Reference" "C17"
 			(at 67.31 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4291,7 +4254,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C4")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -4309,7 +4272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f911453-abdd-43f8-99e9-46e1a7e37499")
-		(property "Reference" "U11"
+		(property "Reference" "U15"
 			(at 152.0033 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4391,7 +4354,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "U11")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -4409,7 +4372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81abd2bd-6c2f-4d22-b965-a8753adefd1e")
-		(property "Reference" "C6"
+		(property "Reference" "C18"
 			(at 67.31 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4473,7 +4436,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C6")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -4491,7 +4454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "821eee89-4ef8-455b-8b55-438f2200a9cc")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR076"
 			(at 87.63 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4551,7 +4514,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR019")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -4569,7 +4532,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "887aeb5d-c931-4405-ae6a-bf3e9c7bb04f")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 166.37 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4633,88 +4596,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 185.42 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "89ed2b81-8ed8-47cd-8ea8-c743f3c2f050")
-		(property "Reference" "R12"
-			(at 179.07 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120R"
-			(at 179.07 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 183.642 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 185.42 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "714707c6-d695-47ef-aa22-051688ecc6aa")
-		)
-		(pin "2"
-			(uuid "01c482f9-5ddd-418c-8faf-44e24e3fcfb5")
-		)
-		(instances
-			(project "BeagleBoardController_V1_0"
-				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "R12")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -4732,7 +4614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad1a3ccb-ea9b-4a75-8d5f-9d2c1f4c97d1")
-		(property "Reference" "U6"
+		(property "Reference" "U13"
 			(at 89.7733 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,7 +4714,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "U6")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -4850,7 +4732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2681c2a-9083-40aa-b739-9bb171a1f4a9")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR081"
 			(at 109.22 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4910,7 +4792,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR061")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -4928,7 +4810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2b984cd-00c2-4057-a705-d1818e81f36b")
-		(property "Reference" "U13"
+		(property "Reference" "U16"
 			(at 152.0033 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +4892,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "U13")
+					(reference "U16")
 					(unit 1)
 				)
 			)
@@ -5027,7 +4909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6136d2f-bf12-4ebf-8a54-4f8f5ca69357")
-		(property "Reference" "C10"
+		(property "Reference" "C15"
 			(at 45.974 74.676 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5091,7 +4973,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C10")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -5109,7 +4991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c51877bc-0970-48e0-8c53-99520a6b6535")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR085"
 			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5169,7 +5051,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR029")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -5187,7 +5069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7df4c1f-327a-4280-993e-8fd93da11dbf")
-		(property "Reference" "U12"
+		(property "Reference" "U14"
 			(at 89.7733 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +5169,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "U12")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -5384,7 +5266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cde67267-8022-49b2-965a-dc0da4d727e8")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR073"
 			(at 63.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5444,7 +5326,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR015")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -5462,7 +5344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc6b51d0-e2ba-476a-b494-bbaa19b6100c")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR077"
 			(at 87.63 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5522,7 +5404,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR059")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -5540,7 +5422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df1bc79d-7304-4765-9439-4bf9e7d1b8a7")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR093"
 			(at 198.12 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5600,7 +5482,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR09")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -5618,7 +5500,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4e2ac4a-5184-416c-b16e-4b96e7409fb7")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR079"
 			(at 109.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5678,7 +5560,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR047")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -5696,7 +5578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5f0d1bb-4d92-4dc7-a8b7-e3589f6e215d")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR090"
 			(at 162.56 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5756,7 +5638,89 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR050")
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "KiCadPassives:R_0805")
+		(at 189.23 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7ba5851-93fd-4e22-9e5c-1ff3a7234ab4")
+		(property "Reference" "R29"
+			(at 187.96 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120R"
+			(at 187.96 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "089d5da3-5f5b-4746-9e97-021045efbfc4")
+		)
+		(pin "1"
+			(uuid "f78edf2c-10e6-4c34-aade-69af7d5a7fc1")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -5773,7 +5737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eaaf310b-9817-4ee1-87da-ce0d18cc256c")
-		(property "Reference" "CON11"
+		(property "Reference" "CON12"
 			(at 201.93 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +5804,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "CON11")
+					(reference "CON12")
 					(unit 1)
 				)
 			)
@@ -5857,7 +5821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eedf2061-a216-4d3c-ab82-fc477c699184")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR091"
 			(at 162.56 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5917,7 +5881,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "#PWR066")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -5935,7 +5899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0cebfec-bc42-4b00-9397-18ecebfca62e")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 113.03 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,7 +5963,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/2bfd20b6-ecae-4bea-afdf-2651779cb0e1"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)

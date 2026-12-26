@@ -113,7 +113,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9341959c-5d7a-423b-8679-dac9f141e503")
-		(property "Sheetname" "RS485_RS422"
+		(property "Sheetname" "RS485_RS422_ASYNC (page 9)"
 			(at 213.36 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)

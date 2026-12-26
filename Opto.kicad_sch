@@ -913,7 +913,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -931,7 +931,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -941,24 +941,6 @@
 				)
 			)
 			(symbol "LTV845S_2_1"
-				(pin passive line
-					(at -10.16 -3.81 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at -10.16 1.27 0)
 					(length 2.54)
@@ -970,6 +952,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3056,7 +3056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07c4ad73-1d9a-408a-9bd1-5a3db16d53f5")
-		(property "Reference" "R9"
+		(property "Reference" "R18"
 			(at 189.23 66.802 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,7 +3120,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R9")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3138,7 +3138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ac909d2-3cc1-4ae5-9fb3-02ada76a57ea")
-		(property "Reference" "R21"
+		(property "Reference" "R23"
 			(at 227.33 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3200,7 +3200,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -3218,7 +3218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c29a24b-ad94-490a-8881-3b8402abe98c")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR063"
 			(at 194.31 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3278,7 +3278,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR089")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -3296,7 +3296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1518b211-64d8-469c-8fcc-3b2f0b902df9")
-		(property "Reference" "R13"
+		(property "Reference" "R25"
 			(at 228.6 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +3358,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R13")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3376,7 +3376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1554e486-2e9e-4403-8595-ed758c083c22")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR059"
 			(at 194.31 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -3436,7 +3436,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR042")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -3455,7 +3455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23a22f73-90c6-4404-a000-8c0589694e03")
-		(property "Reference" "U17"
+		(property "Reference" "U11"
 			(at 210.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,7 +3511,7 @@
 		(pin "2"
 			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa55")
 		)
-		(pin "2"
+		(pin "16"
 			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd720")
 		)
 		(pin "1"
@@ -3535,7 +3535,7 @@
 		(pin "3"
 			(uuid "91a9e312-91d8-4418-a52d-35e65c69daeb")
 		)
-		(pin "3"
+		(pin "15"
 			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553b")
 		)
 		(pin "11"
@@ -3559,7 +3559,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U17")
+					(reference "U11")
 					(unit 4)
 				)
 			)
@@ -3577,7 +3577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "334fb63f-95e5-444e-938c-292ca78389d7")
-		(property "Reference" "U17"
+		(property "Reference" "U11"
 			(at 78.74 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3631,57 +3631,57 @@
 			)
 		)
 		(pin "2"
-			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa55")
+			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa56")
 		)
-		(pin "2"
-			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd720")
+		(pin "16"
+			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd721")
 		)
 		(pin "1"
-			(uuid "625004a6-641c-49d3-bdbd-8cef653f4006")
+			(uuid "625004a6-641c-49d3-bdbd-8cef653f4007")
 		)
 		(pin "5"
-			(uuid "205af703-71fd-4819-b345-4ac303b98dcb")
+			(uuid "205af703-71fd-4819-b345-4ac303b98dcc")
 		)
 		(pin "6"
-			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b940d")
+			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b940e")
 		)
 		(pin "12"
-			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee00")
+			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee01")
 		)
 		(pin "13"
-			(uuid "52b5df73-8ead-4745-b0df-45010e1a746a")
+			(uuid "52b5df73-8ead-4745-b0df-45010e1a746b")
 		)
 		(pin "14"
-			(uuid "874a961e-83d0-4bf8-9677-8a9431814dcb")
+			(uuid "874a961e-83d0-4bf8-9677-8a9431814dcc")
+		)
+		(pin "15"
+			(uuid "91a9e312-91d8-4418-a52d-35e65c69daec")
 		)
 		(pin "3"
-			(uuid "91a9e312-91d8-4418-a52d-35e65c69daeb")
-		)
-		(pin "3"
-			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553b")
+			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553c")
 		)
 		(pin "11"
-			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23b")
+			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23c")
 		)
 		(pin "4"
-			(uuid "78984f67-403f-44d6-bd5b-1f3548752b11")
+			(uuid "78984f67-403f-44d6-bd5b-1f3548752b12")
 		)
 		(pin "9"
-			(uuid "2826439b-ed37-4272-91c4-955441a2f018")
+			(uuid "2826439b-ed37-4272-91c4-955441a2f019")
 		)
 		(pin "10"
-			(uuid "3bae4844-4569-449b-814c-a1927f534f7a")
+			(uuid "3bae4844-4569-449b-814c-a1927f534f7b")
 		)
 		(pin "8"
-			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf0")
+			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf1")
 		)
 		(pin "7"
-			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6e8")
+			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6e9")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U17")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -3698,7 +3698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ca83b27-8b31-4746-b173-b549face50c3")
-		(property "Reference" "R8"
+		(property "Reference" "R17"
 			(at 188.976 48.006 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3762,7 +3762,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R8")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -3780,7 +3780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dae11d6-ebe3-4139-ab73-a0b9b86bca2c")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR066"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3840,7 +3840,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR087")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -3858,7 +3858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f81f673-c33a-4ca7-a486-549d96d87cc0")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 78.74 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3929,7 +3929,7 @@
 		(pin "12"
 			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e85")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d86")
 		)
 		(pin "10"
@@ -3950,7 +3950,7 @@
 		(pin "7"
 			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a7")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc21")
 		)
 		(pin "8"
@@ -3962,7 +3962,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U9")
+					(reference "U10")
 					(unit 3)
 				)
 			)
@@ -3979,7 +3979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "546e65ae-9a18-4336-9ff0-4e5869e6f6dd")
-		(property "Reference" "CON8"
+		(property "Reference" "CON10"
 			(at 253.746 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4061,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "CON8")
+					(reference "CON10")
 					(unit 1)
 				)
 			)
@@ -4079,7 +4079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d4c8fa5-b49e-444f-aa81-f0a176569aaf")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR053"
 			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4139,7 +4139,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR07")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -4256,7 +4256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68556ba0-35b1-4df8-841d-2cc5c1429d12")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR056"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4316,7 +4316,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR037")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -4334,7 +4334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a95c1d9-e5f8-4c24-900f-a4234c025575")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR054"
 			(at 68.58 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4394,7 +4394,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR035")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -4412,7 +4412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ccddcab-4ae3-4721-a30c-3e2de6fbbb0d")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR058"
 			(at 68.58 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +4472,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR086")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -4491,7 +4491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70a15f78-f0b9-4db9-88ff-b55c011c4620")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 212.09 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4553,7 +4553,7 @@
 		(pin "3"
 			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b0")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e0")
 		)
 		(pin "7"
@@ -4565,7 +4565,7 @@
 		(pin "8"
 			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f7e")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "2c6481af-8edb-4194-be79-d9ae3852639a")
 		)
 		(pin "14"
@@ -4595,7 +4595,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U10")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -4612,7 +4612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71641238-d924-4a9f-a2d5-f2693709affa")
-		(property "Reference" "R19"
+		(property "Reference" "R20"
 			(at 188.468 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4676,7 +4676,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R19")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -4694,7 +4694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "725a9d04-7b33-4f1a-8ad4-675d34976c9a")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR057"
 			(at 68.58 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4754,7 +4754,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR085")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -4773,7 +4773,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e9e83e9-94d6-46f8-8f16-6cc3c9d898e4")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 210.82 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,10 +4832,10 @@
 		(pin "6"
 			(uuid "8cbbc2c8-935c-412d-b418-17084a8fb57f")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "36f95882-6fb8-4fc1-bb60-0cac335b10b1")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "ceb70323-93e4-477f-8bd6-2da3504c43e1")
 		)
 		(pin "7"
@@ -4877,7 +4877,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U10")
+					(reference "U12")
 					(unit 4)
 				)
 			)
@@ -4896,7 +4896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f816e46-cbc9-47c9-a55b-555443a53930")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 212.09 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4970,13 +4970,13 @@
 		(pin "8"
 			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f80")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "2c6481af-8edb-4194-be79-d9ae3852639c")
 		)
 		(pin "14"
 			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f2")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd2")
 		)
 		(pin "11"
@@ -5000,7 +5000,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U10")
+					(reference "U12")
 					(unit 2)
 				)
 			)
@@ -5018,7 +5018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8023bc78-9a97-49ea-a839-f79e54c5ecb5")
-		(property "Reference" "U17"
+		(property "Reference" "U11"
 			(at 78.74 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5072,57 +5072,57 @@
 			)
 		)
 		(pin "2"
-			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa55")
+			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa57")
 		)
-		(pin "2"
-			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd720")
+		(pin "15"
+			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd722")
 		)
 		(pin "1"
-			(uuid "625004a6-641c-49d3-bdbd-8cef653f4006")
+			(uuid "625004a6-641c-49d3-bdbd-8cef653f4008")
 		)
 		(pin "5"
-			(uuid "205af703-71fd-4819-b345-4ac303b98dcb")
+			(uuid "205af703-71fd-4819-b345-4ac303b98dcd")
 		)
 		(pin "6"
-			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b940d")
+			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b940f")
 		)
 		(pin "12"
-			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee00")
+			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee02")
 		)
 		(pin "13"
-			(uuid "52b5df73-8ead-4745-b0df-45010e1a746a")
+			(uuid "52b5df73-8ead-4745-b0df-45010e1a746c")
 		)
 		(pin "14"
-			(uuid "874a961e-83d0-4bf8-9677-8a9431814dcb")
+			(uuid "874a961e-83d0-4bf8-9677-8a9431814dcd")
+		)
+		(pin "16"
+			(uuid "91a9e312-91d8-4418-a52d-35e65c69daed")
 		)
 		(pin "3"
-			(uuid "91a9e312-91d8-4418-a52d-35e65c69daeb")
-		)
-		(pin "3"
-			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553b")
+			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553d")
 		)
 		(pin "11"
-			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23b")
+			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23d")
 		)
 		(pin "4"
-			(uuid "78984f67-403f-44d6-bd5b-1f3548752b11")
+			(uuid "78984f67-403f-44d6-bd5b-1f3548752b13")
 		)
 		(pin "9"
-			(uuid "2826439b-ed37-4272-91c4-955441a2f018")
+			(uuid "2826439b-ed37-4272-91c4-955441a2f01a")
 		)
 		(pin "10"
-			(uuid "3bae4844-4569-449b-814c-a1927f534f7a")
+			(uuid "3bae4844-4569-449b-814c-a1927f534f7c")
 		)
 		(pin "8"
-			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf0")
+			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf2")
 		)
 		(pin "7"
-			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6e8")
+			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6ea")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U17")
+					(reference "U11")
 					(unit 2)
 				)
 			)
@@ -5140,7 +5140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80cc9269-bee0-4b84-8327-50778cfff3fd")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR068"
 			(at 201.93 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5200,7 +5200,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR038")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -5218,7 +5218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "914f9378-3b92-4cde-bab8-5936504111e2")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 78.74 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5289,7 +5289,7 @@
 		(pin "12"
 			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e86")
 		)
-		(pin "2"
+		(pin "16"
 			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d87")
 		)
 		(pin "10"
@@ -5316,13 +5316,13 @@
 		(pin "8"
 			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614c")
 		)
-		(pin "3"
+		(pin "15"
 			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d81e")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U9")
+					(reference "U10")
 					(unit 4)
 				)
 			)
@@ -5339,7 +5339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "940069b5-f64f-490d-afa2-29ab4dcc560c")
-		(property "Reference" "R5"
+		(property "Reference" "R12"
 			(at 55.626 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5401,7 +5401,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R5")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5419,7 +5419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9404c9fd-7028-4f7a-abbc-dc81e05457b9")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR065"
 			(at 200.66 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5479,7 +5479,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR041")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -5496,7 +5496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94559c6a-0b8e-4c76-ad53-3494167202e0")
-		(property "Reference" "R3"
+		(property "Reference" "R10"
 			(at 55.626 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5558,7 +5558,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R3")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5576,7 +5576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99b19995-0bd2-4b98-a308-f71306a685b1")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR060"
 			(at 194.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5636,7 +5636,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR043")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -5655,7 +5655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a21ec96-4db9-4234-9f4e-d00a8d7c8fda")
-		(property "Reference" "U17"
+		(property "Reference" "U11"
 			(at 210.82 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5708,58 +5708,58 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa55")
+		(pin "16"
+			(uuid "d8b12e52-f3c1-4645-86ca-b6c7a07bfa58")
 		)
 		(pin "2"
-			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd720")
+			(uuid "afc74de1-5bc7-4b10-990c-4fb65eefd723")
 		)
 		(pin "1"
-			(uuid "625004a6-641c-49d3-bdbd-8cef653f4006")
+			(uuid "625004a6-641c-49d3-bdbd-8cef653f4009")
 		)
 		(pin "5"
-			(uuid "205af703-71fd-4819-b345-4ac303b98dcb")
+			(uuid "205af703-71fd-4819-b345-4ac303b98dce")
 		)
 		(pin "6"
-			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b940d")
+			(uuid "9ad170e5-28e2-45eb-b8c7-9ecbb42b9410")
 		)
 		(pin "12"
-			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee00")
+			(uuid "2b0ecdf2-8dce-4651-b43f-93ab42b8ee03")
 		)
 		(pin "13"
-			(uuid "52b5df73-8ead-4745-b0df-45010e1a746a")
+			(uuid "52b5df73-8ead-4745-b0df-45010e1a746d")
 		)
 		(pin "14"
-			(uuid "874a961e-83d0-4bf8-9677-8a9431814dcb")
+			(uuid "874a961e-83d0-4bf8-9677-8a9431814dce")
 		)
 		(pin "3"
-			(uuid "91a9e312-91d8-4418-a52d-35e65c69daeb")
+			(uuid "91a9e312-91d8-4418-a52d-35e65c69daee")
 		)
-		(pin "3"
-			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553b")
+		(pin "15"
+			(uuid "a2e08d68-f419-43b1-869d-d0f31af3553e")
 		)
 		(pin "11"
-			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23b")
+			(uuid "721d954c-c52f-4ed1-a546-5134bb92c23e")
 		)
 		(pin "4"
-			(uuid "78984f67-403f-44d6-bd5b-1f3548752b11")
+			(uuid "78984f67-403f-44d6-bd5b-1f3548752b14")
 		)
 		(pin "9"
-			(uuid "2826439b-ed37-4272-91c4-955441a2f018")
+			(uuid "2826439b-ed37-4272-91c4-955441a2f01b")
 		)
 		(pin "10"
-			(uuid "3bae4844-4569-449b-814c-a1927f534f7a")
+			(uuid "3bae4844-4569-449b-814c-a1927f534f7d")
 		)
 		(pin "8"
-			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf0")
+			(uuid "8e510913-6fde-494a-86e6-a669fa21ebf3")
 		)
 		(pin "7"
-			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6e8")
+			(uuid "c4e976ff-f962-4160-9df3-5d3fff35f6eb")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U17")
+					(reference "U11")
 					(unit 3)
 				)
 			)
@@ -5777,7 +5777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b85e2f9-920b-429c-af5e-4a32d1f65c5d")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR067"
 			(at 200.66 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5837,7 +5837,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR088")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -5856,7 +5856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bb2997c-458d-468e-b6a1-60fc2c7d2c59")
-		(property "Reference" "U10"
+		(property "Reference" "U12"
 			(at 212.09 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,13 +5930,13 @@
 		(pin "8"
 			(uuid "36a4c023-33e3-4dd5-aa2d-72dc3f162f81")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "2c6481af-8edb-4194-be79-d9ae3852639d")
 		)
 		(pin "14"
 			(uuid "76933e67-9d54-4904-8e25-54b30e4ab4f3")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "8a637401-6bb6-490f-ab79-d9576172ccd3")
 		)
 		(pin "11"
@@ -5960,7 +5960,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U10")
+					(reference "U12")
 					(unit 3)
 				)
 			)
@@ -5978,7 +5978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ecad0cf-fe2a-4efb-b253-5ed2879734b1")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 78.74 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6049,7 +6049,7 @@
 		(pin "12"
 			(uuid "bd1b3da0-9506-4cce-a622-c2af92216e87")
 		)
-		(pin "2"
+		(pin "15"
 			(uuid "8b4ee789-2fa1-499a-8627-91ed0f956d88")
 		)
 		(pin "10"
@@ -6070,7 +6070,7 @@
 		(pin "7"
 			(uuid "bf5e5265-b51d-446c-8e97-73c4469153a9")
 		)
-		(pin "3"
+		(pin "16"
 			(uuid "ee75b792-ab3c-47c0-97cd-69dfbe25bc23")
 		)
 		(pin "8"
@@ -6082,7 +6082,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U9")
+					(reference "U10")
 					(unit 2)
 				)
 			)
@@ -6100,7 +6100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a18891db-39fb-40ec-8ee4-6fb533e5287e")
-		(property "Reference" "R15"
+		(property "Reference" "R27"
 			(at 228.6 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +6162,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R15")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -6179,7 +6179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a431866e-2cfa-4e47-abbf-b9d0dca89a01")
-		(property "Reference" "CON13"
+		(property "Reference" "CON9"
 			(at 252.984 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6249,7 +6249,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "CON13")
+					(reference "CON9")
 					(unit 1)
 				)
 			)
@@ -6266,7 +6266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad4261f5-8e0a-4a13-9eb1-1fbdd11f70e7")
-		(property "Reference" "R18"
+		(property "Reference" "R15"
 			(at 55.626 144.526 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6328,7 +6328,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R18")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -6346,7 +6346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "addf89b5-757a-4606-ab52-c078995e98cf")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR055"
 			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6406,7 +6406,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR036")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -6423,7 +6423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afd4eac5-d689-4f41-bb36-1346e430945e")
-		(property "Reference" "R10"
+		(property "Reference" "R19"
 			(at 188.468 87.122 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6487,7 +6487,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R10")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -6505,7 +6505,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b020898e-c32d-42fc-909b-21b78552a288")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR061"
 			(at 194.31 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6565,7 +6565,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR044")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -6582,7 +6582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2fc2463-6565-48dd-a374-81fd9ad74d0a")
-		(property "Reference" "R20"
+		(property "Reference" "R21"
 			(at 188.468 129.032 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +6646,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R20")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -6664,7 +6664,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9cc1d06-eda1-4251-a6cc-c8f63eb51e4e")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR064"
 			(at 194.31 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +6724,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR090")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -6742,7 +6742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2968e46-cbbc-47a5-9dfb-5eac38cdfd74")
-		(property "Reference" "R16"
+		(property "Reference" "R22"
 			(at 227.33 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R16")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -6821,7 +6821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4963283-87eb-4036-b982-90d5d3ced335")
-		(property "Reference" "R17"
+		(property "Reference" "R14"
 			(at 55.626 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6883,7 +6883,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R17")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -6900,7 +6900,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd874e6a-aa7a-44eb-8c2d-c6ea06092c0e")
-		(property "Reference" "CON12"
+		(property "Reference" "CON8"
 			(at 122.174 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6970,7 +6970,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "CON12")
+					(reference "CON8")
 					(unit 1)
 				)
 			)
@@ -6988,7 +6988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0f57d1b-0383-4519-8b80-c0d0174735a8")
-		(property "Reference" "R14"
+		(property "Reference" "R26"
 			(at 228.6 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +7050,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R14")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -7068,7 +7068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d99b62ba-67fb-4ab0-ba0d-352cebfab317")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 78.74 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7124,7 +7124,7 @@
 		(pin "14"
 			(uuid "2c0d3835-3a32-4c6b-b56d-230f4cf00bf0")
 		)
-		(pin "2"
+		(pin "16"
 			(uuid "73e032aa-1821-4272-960b-2aee3ca83f43")
 		)
 		(pin "9"
@@ -7166,13 +7166,13 @@
 		(pin "8"
 			(uuid "6251fbbd-6ca4-48a9-b225-0e29a52a614e")
 		)
-		(pin "3"
+		(pin "15"
 			(uuid "c03dd36e-f3b5-4376-9e14-28468f98d820")
 		)
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "U9")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -7189,7 +7189,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc5548cf-e49c-45d3-a1d1-796fde414fda")
-		(property "Reference" "R6"
+		(property "Reference" "R13"
 			(at 55.626 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7251,7 +7251,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R6")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -7269,7 +7269,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e501f015-dee5-4f28-a4da-34f42f532c89")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR070"
 			(at 201.93 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7329,7 +7329,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR040")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -7347,7 +7347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e76033e5-644f-48c9-8f80-d718a56e180a")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR062"
 			(at 194.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7407,7 +7407,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR045")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -7425,7 +7425,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eac23d7b-171e-44da-975e-ccc256da68ed")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 227.33 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7487,7 +7487,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -7504,7 +7504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec3582b4-4b8c-49a7-8f67-4c2bb8dea328")
-		(property "Reference" "R4"
+		(property "Reference" "R11"
 			(at 55.626 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7566,7 +7566,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R4")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -7583,7 +7583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef66ed9f-2a1f-4208-a024-4fbbd71d6051")
-		(property "Reference" "R7"
+		(property "Reference" "R16"
 			(at 188.976 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7647,7 +7647,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "R7")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -7665,7 +7665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb6e2daa-1bda-44d2-a6d5-b9baa1489c5a")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR069"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7725,7 +7725,7 @@
 		(instances
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/ea4516ba-61ca-4de0-9e2a-dbe5fe4b957c"
-					(reference "#PWR039")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
