@@ -3868,7 +3868,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 78.74 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4501,7 +4501,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 212.09 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4783,7 +4783,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 210.82 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,7 +4906,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 212.09 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,7 +5228,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 78.74 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,7 +5866,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 212.09 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,7 +5988,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 78.74 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7078,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "LTV845S"
 			(at 78.74 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
