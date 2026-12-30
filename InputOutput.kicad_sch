@@ -262,7 +262,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+			(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 				(at 2.286 -11.176 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1508,7 +1508,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 60.706 0)
 			(hide yes)
 			(show_name no)
@@ -1708,7 +1708,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -1826,7 +1826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 37.846 59.436 0)
 			(hide yes)
 			(show_name no)
@@ -2022,7 +2022,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 45.466 0)
 			(hide yes)
 			(show_name no)
@@ -2296,7 +2296,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 106.426 0)
 			(hide yes)
 			(show_name no)
@@ -2492,7 +2492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 92.456 0)
 			(hide yes)
 			(show_name no)
@@ -2778,7 +2778,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 97.536 121.666 0)
 			(hide yes)
 			(show_name no)

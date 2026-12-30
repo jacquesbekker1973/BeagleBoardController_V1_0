@@ -1270,23 +1270,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 76.2) (xy 147.32 76.2)
+			(xy 127 63.5) (xy 156.21 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45be2448-14e3-4003-92e4-9f27127674a5")
-	)
-	(wire
-		(pts
-			(xy 127 68.58) (xy 147.32 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "480afac4-b29f-4cfe-aeec-a97dc320c720")
+		(uuid "1058fb28-2e32-4243-b2b3-45359520dce4")
 	)
 	(wire
 		(pts
@@ -1300,53 +1290,13 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 78.74) (xy 147.32 90.17)
+			(xy 127 68.58) (xy 156.21 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4ba09733-53ec-4962-a690-b670467025c2")
-	)
-	(wire
-		(pts
-			(xy 121.92 50.8) (xy 147.32 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c1633c2-072d-4e6f-8bd7-eb4291358d4c")
-	)
-	(wire
-		(pts
-			(xy 127 73.66) (xy 147.32 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ec522bf-4c06-4322-b68b-f022ab498d81")
-	)
-	(wire
-		(pts
-			(xy 121.92 86.36) (xy 121.92 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "519382ad-a1b3-43e2-888b-088efa3925f5")
-	)
-	(wire
-		(pts
-			(xy 127 71.12) (xy 147.32 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69b04bd2-abef-430e-8c89-ae26af90e39a")
+		(uuid "6dc9e82c-1039-4044-86af-6575b616a2e3")
 	)
 	(wire
 		(pts
@@ -1380,6 +1330,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 66.04) (xy 156.21 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87caea6d-0362-47ad-8897-40a0bbc51bf0")
+	)
+	(wire
+		(pts
 			(xy 80.01 71.12) (xy 106.68 71.12)
 		)
 		(stroke
@@ -1390,13 +1350,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 63.5) (xy 147.32 63.5)
+			(xy 127 73.66) (xy 156.21 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a237fa91-0ee8-4a69-b84b-3ca0e004bf4d")
+		(uuid "951faaa4-8a41-42e8-9938-4a065688104c")
 	)
 	(wire
 		(pts
@@ -1407,6 +1367,26 @@
 			(type default)
 		)
 		(uuid "a26c0e51-0cfc-4bc2-bded-688e68fafdd1")
+	)
+	(wire
+		(pts
+			(xy 147.32 78.74) (xy 156.21 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a29ce07c-1e80-40f2-9bb0-c9ad2a2b6700")
+	)
+	(wire
+		(pts
+			(xy 121.92 53.34) (xy 121.92 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4e7c6a5-4aa0-42b9-bcaa-332032798973")
 	)
 	(wire
 		(pts
@@ -1430,16 +1410,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 66.04) (xy 147.32 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8dbfc92-1745-453e-a3ed-ce52211db81a")
-	)
-	(wire
-		(pts
 			(xy 111.76 49.53) (xy 111.76 53.34)
 		)
 		(stroke
@@ -1450,33 +1420,33 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 53.34) (xy 121.92 50.8)
+			(xy 121.92 48.26) (xy 132.08 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8340d59-84aa-4d3b-b714-988781c031c9")
+		(uuid "f0cb60e2-b471-485f-988d-8c0e5b800ab0")
 	)
 	(wire
 		(pts
-			(xy 147.32 50.8) (xy 147.32 60.96)
+			(xy 127 76.2) (xy 156.21 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e134ea47-a26e-488c-9d1f-83486347e238")
+		(uuid "f7c167f1-66d0-4eaa-81c8-dc41c964d432")
 	)
 	(wire
 		(pts
-			(xy 121.92 90.17) (xy 147.32 90.17)
+			(xy 127 71.12) (xy 156.21 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f601ada4-908a-48a4-8717-0eccae93e74f")
+		(uuid "f8944bf7-7d0a-45b9-bf7c-f33c96ea09af")
 	)
 	(global_label "BB_MOSI"
 		(shape input)
@@ -2142,7 +2112,7 @@
 	)
 	(symbol
 		(lib_id "KiCadConnectors:15EDGRC-3.81-8P")
-		(at 151.13 83.82 0)
+		(at 160.02 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2152,7 +2122,7 @@
 		(dnp no)
 		(uuid "f52e864f-febc-499d-ae70-2799d94edd2f")
 		(property "Reference" "CON5"
-			(at 150.876 82.296 0)
+			(at 159.766 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2163,7 +2133,7 @@
 			)
 		)
 		(property "Value" "15EDGRC-8P"
-			(at 151.13 83.82 0)
+			(at 160.02 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2173,7 +2143,7 @@
 			)
 		)
 		(property "Footprint" "KiCadConnectors:15EDGRC-3.81-8P"
-			(at 151.13 83.82 0)
+			(at 160.02 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,7 +2154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 83.82 0)
+			(at 160.02 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2195,7 +2165,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 151.13 83.82 0)
+			(at 160.02 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
