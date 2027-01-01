@@ -1280,6 +1280,36 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 107.95) (xy 158.75 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "107a3150-15e3-48f3-b706-265185a5f867")
+	)
+	(wire
+		(pts
+			(xy 121.92 86.36) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11995aa1-4fcf-403d-b695-640e4f75307c")
+	)
+	(wire
+		(pts
+			(xy 142.24 81.28) (xy 156.21 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15f1fe09-6b9a-46fd-9488-44677117ab69")
+	)
+	(wire
+		(pts
 			(xy 91.44 73.66) (xy 106.68 73.66)
 		)
 		(stroke
@@ -1287,6 +1317,16 @@
 			(type default)
 		)
 		(uuid "4b55e209-ad03-4db9-a187-e183667373c6")
+	)
+	(wire
+		(pts
+			(xy 151.13 107.95) (xy 151.13 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f5d0985-2fa2-4ec5-a830-001e8233e897")
 	)
 	(wire
 		(pts
@@ -1340,6 +1380,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 120.65) (xy 151.13 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e31b7d1-5fb0-426b-bc5f-7da1e3048891")
+	)
+	(wire
+		(pts
 			(xy 80.01 71.12) (xy 106.68 71.12)
 		)
 		(stroke
@@ -1370,7 +1420,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 78.74) (xy 156.21 78.74)
+			(xy 153.67 78.74) (xy 156.21 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1430,6 +1480,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 124.46) (xy 158.75 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f681ec4d-76f5-4a59-8851-494dcc24816e")
+	)
+	(wire
+		(pts
 			(xy 127 76.2) (xy 156.21 76.2)
 		)
 		(stroke
@@ -1447,6 +1507,16 @@
 			(type default)
 		)
 		(uuid "f8944bf7-7d0a-45b9-bf7c-f33c96ea09af")
+	)
+	(wire
+		(pts
+			(xy 121.92 93.98) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe3bc65-883c-4e0a-9d67-fe43757738ac")
 	)
 	(global_label "BB_MOSI"
 		(shape input)
@@ -1493,6 +1563,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "VCC2"
+		(shape bidirectional)
+		(at 132.08 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "420af819-5d5b-4057-8b79-62eea226bfce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.0146 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -1568,6 +1662,78 @@
 			)
 		)
 	)
+	(global_label "VCC2"
+		(shape bidirectional)
+		(at 158.75 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be3507ac-60f8-459e-805c-d36a4db16101")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6846 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND2"
+		(shape bidirectional)
+		(at 142.24 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c357d0ab-d254-4a3f-a66d-6d54354b8ef6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.0635 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND2"
+		(shape bidirectional)
+		(at 158.75 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c3a3151b-918d-4fa9-a40b-b057cce320d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.9265 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "BB_MISO"
 		(shape output)
 		(at 80.01 76.2 180)
@@ -1581,6 +1747,54 @@
 		(uuid "ce69b21c-2ad3-433f-9d9e-c59373a0adbc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 68.921 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND2"
+		(shape bidirectional)
+		(at 130.81 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0dfc9c7-a8e4-4186-8f2f-de56553c5d03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.9865 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCC2"
+		(shape bidirectional)
+		(at 153.67 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1e2e49b-5e1a-491f-95d4-6f012918d644")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.7354 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1665,6 +1879,88 @@
 			(project "BeagleBoardController_V1_0"
 				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/d7c59975-28ea-4f44-8614-6a2731e47923"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "KiCadPassives:C_0805")
+		(at 151.13 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "86f6b96a-9165-460d-9e14-cd2abcf24988")
+		(property "Reference" "C29"
+			(at 154.94 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 154.94 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 151.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 151.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e12f754-c6c4-4e02-9c54-b949300da9a6")
+		)
+		(pin "2"
+			(uuid "0250f246-7a0f-46df-8973-c1d0aec05a20")
+		)
+		(instances
+			(project "BeagleBoardController_V1_0"
+				(path "/cbb76f9e-dc6c-49f0-9812-d3343ae9458d/d7c59975-28ea-4f44-8614-6a2731e47923"
+					(reference "C29")
 					(unit 1)
 				)
 			)
